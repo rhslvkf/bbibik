@@ -13,8 +13,8 @@ export default function HomeScreen() {
 
     const fetchCourseData = async () => {
         try {
-            // PRD 요구사항에 따른 GitHub Raw URL Fetch 대응 (임시 URL 사용 테스트)
-            const GITHUB_RAW_URL = 'https://raw.githubusercontent.com/parkhyunseok/dummy-repo/main/course.json';
+            // PRD 요구사항에 따른 GitHub Raw URL Fetch 대응
+            const GITHUB_RAW_URL = 'https://raw.githubusercontent.com/rhslvkf/bbibik-data/main/course.json';
             const response = await fetch(GITHUB_RAW_URL);
             const data = await response.json();
             setCourseData(data);
